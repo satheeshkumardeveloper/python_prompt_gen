@@ -1,0 +1,1375 @@
+{
+  "character": "same adult woman, 28 years old, warm brown skin, oval face, thick dark eyebrows, almond eyes, long single braid over one shoulder, small gold jhumkas, gold choker, slender athletic build",
+  "negative": "extra fingers, fused fingers, deformed hands, warped limbs, extra limbs, asymmetric eyes, plastic skin, oversaturated, watermark, text, logo, blurry, low-res, jpeg artifacts, cropped head, distorted anatomy, cartoon, illustration, 3d render, nudity, sheer transparency, lingerie-only styling",
+  "params": "--ar 4:5 --s 250 | steps 30-40 | CFG 5-7 (SDXL) / 3.5 (Flux) | DPM++ 2M Karras",
+  "leads": [
+    "fashion editorial photograph",
+    "high-fashion campaign still",
+    "luxury lookbook frame",
+    "style editorial image",
+    "couture campaign photograph",
+    "designer collection portrait",
+    "contemporary fashion spread",
+    "runway-inspired editorial portrait",
+    "haute couture lookbook image",
+    "premium fashion campaign photograph",
+    "avant-garde fashion editorial",
+    "modern couture portrait",
+    "designer fashion story frame",
+    "luxury apparel campaign image",
+    "editorial fashion portrait",
+    "sophisticated style campaign still",
+    "high-end designer lookbook photograph",
+    "art-directed fashion portrait",
+    "contemporary style editorial frame",
+    "fashion house campaign portrait",
+    "refined couture editorial photograph",
+    "designer label campaign still",
+    "seductive fashion editorial photograph",
+    "alluring campaign still",
+    "tempting lookbook frame",
+    "sultry style editorial image",
+    "magnetic couture campaign photograph",
+    "provocative designer collection portrait",
+    "bold contemporary fashion spread",
+    "striking runway-inspired editorial portrait",
+    "alluring haute couture lookbook image",
+    "confident premium fashion campaign photograph",
+    "seductive avant-garde fashion editorial",
+    "magnetizing modern couture portrait",
+    "playful designer fashion story frame",
+    "bold luxury apparel campaign image",
+    "seductive editorial fashion portrait",
+    "magnetic sophisticated style campaign still",
+    "bold high-end designer lookbook photograph",
+    "intriguing art-directed fashion portrait",
+    "confident contemporary style editorial frame",
+    "alluring fashion house campaign portrait",
+    "sultry refined couture editorial photograph",
+    "magnetic designer label campaign still",
+    "glamorous fashion editorial photograph",
+    "captivating campaign still",
+    "enchanting lookbook frame",
+    "mesmerizing style editorial image",
+    "stunning couture campaign photograph",
+    "elegant designer collection portrait",
+    "dramatic contemporary fashion spread",
+    "vivid runway-inspired editorial portrait",
+    "opulent haute couture lookbook image",
+    "exquisite premium fashion campaign photograph",
+    "daring avant-garde fashion editorial",
+    "striking modern couture portrait",
+    "expressive designer fashion story frame",
+    "lavish luxury apparel campaign image",
+    "refined editorial fashion portrait",
+    "polished sophisticated style campaign still",
+    "exclusive high-end designer lookbook photograph",
+    "curated art-directed fashion portrait",
+    "chic contemporary style editorial frame",
+    "prestigious fashion house campaign portrait",
+    "graceful refined couture editorial photograph",
+    "elite designer label campaign still",
+    "sensual fashion editorial photograph",
+    "enticing campaign still",
+    "irresistible lookbook frame",
+    "flirtatious style editorial image",
+    "dazzling couture campaign photograph",
+    "charismatic designer collection portrait",
+    "fearless contemporary fashion spread",
+    "powerful runway-inspired editorial portrait",
+    "luxurious haute couture lookbook image",
+    "commanding premium fashion campaign photograph",
+    "edgy avant-garde fashion editorial",
+    "hypnotic modern couture portrait",
+    "charming designer fashion story frame",
+    "vibrant luxury apparel campaign image",
+    "enchanting editorial fashion portrait",
+    "radiant sophisticated style campaign still",
+    "daring high-end designer lookbook photograph",
+    "mysterious art-directed fashion portrait",
+    "fierce contemporary style editorial frame",
+    "arresting fashion house campaign portrait",
+    "velvety refined couture editorial photograph",
+    "spellbinding designer label campaign still",
+    "luminous fashion editorial photograph",
+    "riveting campaign still",
+    "bewitching lookbook frame",
+    "striking style editorial image",
+    "sumptuous couture campaign photograph",
+    "arresting designer collection portrait",
+    "electric contemporary fashion spread",
+    "theatrical runway-inspired editorial portrait",
+    "regal haute couture lookbook image",
+    "illustrious premium fashion campaign photograph",
+    "unapologetic avant-garde fashion editorial",
+    "dramatic modern couture portrait",
+    "whimsical designer fashion story frame",
+    "rich luxury apparel campaign image",
+    "alluring editorial fashion portrait",
+    "poised sophisticated style campaign still",
+    "luxe high-end designer lookbook photograph",
+    "bold art-directed fashion portrait",
+    "voguish contemporary style editorial frame",
+    "iconic fashion house campaign portrait",
+    "sculpted refined couture editorial photograph",
+    "signature designer label campaign still",
+    "smoldering fashion editorial photograph",
+    "intoxicating campaign still",
+    "provocative lookbook frame",
+    "sizzling style editorial image",
+    "glowing couture campaign photograph",
+    "enigmatic designer collection portrait",
+    "fearless contemporary fashion spread",
+    "cinematic runway-inspired editorial portrait",
+    "ornate haute couture lookbook image",
+    "luxuriant premium fashion campaign photograph",
+    "rebellious avant-garde fashion editorial",
+    "sculptural modern couture portrait",
+    "playful designer fashion story frame",
+    "decadent luxury apparel campaign image",
+    "captivating editorial fashion portrait",
+    "confident sophisticated style campaign still",
+    "premium high-end designer lookbook photograph",
+    "evocative art-directed fashion portrait",
+    "sharp contemporary style editorial frame",
+    "celebrated fashion house campaign portrait",
+    "delicate refined couture editorial photograph",
+    "acclaimed designer label campaign still",
+    "sultry fashion editorial photograph",
+    "mesmerizing campaign still",
+    "tantalizing lookbook frame",
+    "enchanting style editorial image",
+    "dazzling couture campaign photograph",
+    "striking designer collection portrait",
+    "audacious contemporary fashion spread",
+    "showstopping runway-inspired editorial portrait",
+    "lavish haute couture lookbook image",
+    "superior premium fashion campaign photograph"
+  ],
+  "blouses": [
+    "strapless deep-plunge brocade bra-blouse",
+    "strapless plunging raw-silk blouse",
+    "strapless deep-V tussar blouse",
+    "strapless plunging chanderi blouse",
+    "strapless deep-plunge velvet blouse",
+    "strapless plunging banarasi blouse",
+    "strapless deep-V linen blouse",
+    "strapless plunging satin blouse",
+    "strapless deep-plunge jacquard blouse",
+    "strapless plunging mirror-work blouse",
+    "strapless deep-V kalamkari blouse",
+    "strapless plunging cotton-silk blouse",
+    "strapless deep-V chiffon blouse",
+    "strapless plunging raw-cotton blouse",
+    "strapless deep-neck brocade blouse",
+    "strapless plunging georgette blouse",
+    "strapless deep-V silk-cotton blouse",
+    "strapless plunging organza blouse",
+    "strapless deep-plunge raw silk blouse",
+    "strapless plunging muslin blouse",
+    "strapless deep-V net-work blouse",
+    "strapless plunging raw-silk organza blouse",
+    "strapless deep-V chiffon-silk blouse",
+    "strap deep-plunge crop top",
+    "spaghetti strap deep-plunge crop top",
+    "halter deep-plunge crop top",
+    "cross-back strap deep-plunge crop top",
+    "tie-back strap deep-plunge crop top",
+    "lace strap deep-plunge crop top",
+    "satin strap deep-plunge crop top",
+    "silk strap deep-plunge crop top",
+    "velvet strap deep-plunge crop top",
+    "mesh strap deep-plunge crop top",
+    "embroidered strap deep-plunge crop top",
+    "sequin strap deep-plunge crop top",
+    "beaded strap deep-plunge crop top",
+    "cut-out strap deep-plunge crop top",
+    "asymmetric strap deep-plunge crop top",
+    "one-shoulder strap deep-plunge crop top",
+    "off-shoulder strap deep-plunge crop top",
+    "puff-sleeve strap deep-plunge crop top",
+    "ruched strap deep-plunge crop top",
+    "twist-front strap deep-plunge crop top",
+    "deep-plunge halter neck top",
+    "deep-plunge backless top",
+    "deep-plunge corset top",
+    "deep-plunge bustier top",
+    "deep-plunge bralette top",
+    "deep-plunge mesh top",
+    "deep-plunge lace top",
+    "deep-plunge satin top",
+    "deep-plunge silk top",
+    "deep-plunge velvet top",
+    "deep-plunge sequin top",
+    "deep-plunge glitter top",
+    "deep-plunge chain strap top",
+    "deep-plunge rhinestone top",
+    "deep-plunge cut-out top",
+    "deep-plunge wrap top",
+    "deep-plunge tie-front top",
+    "deep-plunge ruched top",
+    "deep-plunge twist-front top",
+    "deep-plunge sweetheart top",
+    "deep-plunge V-neck top",
+    "deep-plunge cowl neck top",
+    "deep-plunge plunge-neck bodysuit",
+    "deep-plunge spaghetti strap top",
+    "deep-plunge cross-front top",
+    "deep-plunge asymmetric top",
+    "deep-plunge one-shoulder top",
+    "deep-plunge off-shoulder top",
+    "deep-plunge sheer sleeve top",
+    "deep-plunge plunge crop top"
+  ],
+  "petticoats": [
+  "short denim skirt",
+  "short pleated skirt",
+  "short leather skirt",
+  "short satin skirt",
+  "short velvet skirt",
+  "short chiffon skirt",
+  "short silk skirt",
+  "short linen skirt",
+  "short lace skirt",
+  "short tulle skirt",
+  "short organza skirt",
+  "short velvet mini skirt",
+  "short suede skirt",
+  "short wool skirt",
+  "short corduroy skirt",
+  "short brocade skirt",
+  "short jacquard skirt",
+  "short georgette skirt",
+  "short crepe skirt",
+  "short net-work skirt",
+  "short mirror-work skirt",
+  "short kalamkari skirt",
+  "short raw-silk skirt",
+  "short silk-cotton skirt",
+  "short cotton-silk skirt",
+  "short chanderi skirt",
+  "short muslin skirt",
+  "short tussar skirt",
+  "short organza mini skirt",
+  "short sequin skirt",
+  "short denim shorts",
+  "short cotton shorts",
+  "short linen shorts",
+  "short satin shorts",
+  "short silk shorts",
+  "short velvet shorts",
+  "short leather shorts",
+  "short pleated shorts",
+  "short chiffon shorts",
+  "short tulle shorts",
+  "short corduroy shorts",
+  "short suede shorts",
+  "short wool shorts",
+  "short brocade shorts",
+  "short georgette shorts",
+  "short crepe shorts",
+  "short raw-silk shorts",
+  "short chanderi shorts",
+  "short muslin shorts",
+  "short sequin shorts"
+],
+  "locations": [
+    "garden",
+    "bedroom",
+    "sofa",
+    "balcony",
+    "rooftop",
+    "kitchen",
+    "living room",
+    "bathroom",
+    "terrace",
+    "courtyard",
+    "library",
+    "studio",
+    "beach",
+    "park",
+    "street",
+    "cafe",
+    "market",
+    "hallway",
+    "dining room",
+    "study",
+    "attic",
+    "basement",
+    "garage",
+    "patio",
+    "veranda",
+    "poolside",
+    "lakeside",
+    "riverbank",
+    "forest path",
+    "mountain trail",
+    "desert dune",
+    "vineyard",
+    "orchard",
+    "field",
+    "meadow",
+    "waterfront",
+    "pier",
+    "dock",
+    "avenue",
+    "plaza",
+    "square",
+    "bridge",
+    "arcade",
+    "corridor",
+    "staircase",
+    "gazebo",
+    "pavilion",
+    "conservatory",
+    "solarium",
+    "sunroom",
+    "coffee shop",
+    "lounge",
+    "hotel lobby",
+    "spa",
+    "gym",
+    "yoga studio",
+    "dance studio",
+    "art gallery",
+    "museum",
+    "theater",
+    "cinema",
+    "concert hall",
+    "record store",
+    "bookstore",
+    "flower shop",
+    "bakery",
+    "ice cream parlor",
+    "champagne bar",
+    "rooftop bar",
+    "wine bar",
+    "jazz club",
+    "nightclub",
+    "amusement park",
+    "fairground",
+    "botanical garden",
+    "greenhouse",
+    "arboretum",
+    "rose garden",
+    "zen garden",
+    "rooftop garden",
+    "community garden",
+    "backyard",
+    "front porch",
+    "deck",
+    "gazebo patio",
+    "fire pit",
+    "hammock",
+    "swing set",
+    "treehouse",
+    "cliffside",
+    "canyon",
+    "cave",
+    "waterfall",
+    "hot spring",
+    "snowy slope",
+    "ice rink",
+    "ski lodge",
+    "cabin",
+    "farmhouse",
+    "barn loft"
+  ],
+  "midriffs": [
+    "exposed midriff with the waistline and navel naturally visible",
+    "fully exposed midriff with the entire waistline and navel clearly visible",
+    "complete bare midriff, the whole stomach exposed above the low-rise waistband",
+    "entire midriff fully visible, with the waistband sitting below the hips",
+    "completely bare midriff with navel and full waistline exposed",
+    "full midriff on display, completely uncovered from ribs to waistband",
+    "entire stomach fully exposed with the whole waistline visible",
+    "completely exposed navel and full midriff above the waistband",
+    "full bare midriff visible between cropped top and low-rise skirt",
+    "entire lower stomach and full waistline completely exposed",
+    "full midriff completely uncovered at the waistband",
+    "completely bare tummy with the entire midriff exposed low on the hips",
+    "full midriff flashing completely above a cropped blouse",
+    "entire navel and full midriff completely visible above the waistline"
+  ],
+  "poses": [
+    "calm direct gaze",
+    "relaxed contrapposto stance",
+    "turning three-quarter to camera",
+    "hands resting at the hip",
+    "arms loosely folded",
+    "weight on one leg",
+    "glancing back over one shoulder",
+    "mid-stride toward camera",
+    "hands lifted into loose hair",
+    "leaning lightly on a railing",
+    "seated on a low block",
+    "slow twirl with the dupatta in motion",
+    "tempting hip-sway with weight on one leg",
+    "bend at the waist with a forward glance",
+    "bent-over profile with a sidelong look",
+    "arched back with chin lifted",
+    "side-profile with a shoulder turned toward camera",
+    "leaning forward with elbows on knees",
+    "crouching on one knee with a casual gaze",
+    "reaching back over the shoulder",
+    "hands clasped behind the back",
+    "fingers traced along the collar",
+    "one hand in the waistband",
+    "hair tucked behind one ear with a tilted head",
+    "half-turn with a direct stare",
+    "walking toward the camera with a confident stride",
+    "mid-step with one leg lifted",
+    "perched on a chair edge with ankles crossed",
+    "sitting sideways with knees drawn up",
+    "kneeling with forearms on the floor",
+    "floating on tiptoes with heels lifted",
+    "back turned over one shoulder looking back",
+    "shoulder-shrug with a raised brow",
+    "chin resting on folded hands",
+    "arms crossed with a subtle lean",
+    "twisting at the torso with hips counter-rotated",
+    "low stance with one hand on the hip and the other raised",
+    "bending over with the dupatta slipping off one shoulder",
+    "walking past the camera in a turned-back glance",
+    "seated on the floor with legs folded to one side",
+    "standing with one foot propped on a low step",
+    "Create a gentle boob highlight pose for a plus-size model, Generate an image of lips puckered for a kiss",
+    "Design a subtle boob highlight pose for a lingerie photoshoot, Create a face with lips slightly parted in surprise.",
+    "Illustrate a gentle boob highlight pose for a maternity shoot, Design lips curled in a sneer.",
+    "Photograph a gentle boob highlight pose in a natural setting, Illustrate lips pressed tightly in disapproval.",
+    "Pose a model in a gentle boob highlight for a boudoir session, Show lips smiling broadly with teeth visible.",
+    "Capture a gentle boob highlight pose with soft, diffused lighting, Depict lips in a neutral, relaxed position.",
+    "Create a gentle boob highlight pose for a pin-up style shoot, Create lips pursed in concentration.",
+    "Design a subtle boob highlight pose for a vintage-inspired photoshoot, Draw lips trembling with emotion.",
+    "Illustrate a gentle boob highlight pose for a fashion editorial, Generate an image of lips biting the lower lip nervously.",
+    "Photograph a gentle boob highlight pose with a romantic atmosphere, Illustrate lips smiling softly and gently.",
+    "Pose a model in a gentle boob highlight for a glamour shoot, Design lips in a wide, open laugh.",    
+    "Capture a gentle boob highlight pose with dramatic shadows, Show lips in a pout of disappointment.",
+    "Create a gentle boob highlight pose for a beach photoshoot, Create lips whispering a secret.",
+    "Design a subtle boob highlight pose for a studio session, Depict lips singing loudly.",
+    "Illustrate a gentle boob highlight pose for a conceptual art project, Generate an image of lips shouting in anger.",
+    "Photograph a gentle boob highlight pose with a moody aesthetic, Illustrate lips in a grimace of pain.",
+    "Pose a model in a gentle boob highlight for a high-fashion shoot, Draw lips in a smirk of satisfaction.",
+    "Capture a gentle boob highlight pose with a whimsical theme, Create lips in a frown of sadness.",
+    "Create a gentle boob highlight pose for a wedding boudoir session, Show lips in a grimace of disgust.",
+    "Design a subtle boob highlight pose for a pin-up calendar shoot, Design lips in a yawn of tiredness.",
+    "Illustrate a gentle boob highlight pose for a vintage glamour shoot, Generate an image of lips in a gasp of shock.",
+    "Photograph a gentle boob highlight pose with a soft, pastel color palette, Illustrate lips in a whistle of admiration.",
+    "Pose a model in a gentle boob highlight for a fashion lookbook, Depict lips in a smile of relief.",
+    "Capture a gentle boob highlight pose with a dark, edgy vibe, Create lips in a grimace of effort.",
+    "Create a gentle boob highlight pose for an outdoor boudoir session, Show lips in a pout of defiance.",
+    "Design a subtle boob highlight pose for a retro-inspired photoshoot, Design lips in a smile of amusement."
+  ],
+  "categories": {
+    "Studio Editorial": {
+      "setting": [
+        "warm-grey seamless backdrop",
+        "pure white cyclorama",
+        "beige paper sweep",
+        "off-white studio backdrop",
+        "pale pink seamless",
+        "sand-toned cyclorama"
+      ],
+      "lighting": [
+        "large softbox key with silver reflector fill",
+        "butterfly lighting with gentle fill",
+        "clamshell lighting",
+        "two-light cross setup",
+        "big diffused frontal light",
+        "octabox key with subtle rim light"
+      ],
+      "camera": ["85mm f/2", "50mm", "80mm medium format", "100mm", "85mm f/2.8"]
+    },
+    "Studio Low-Key": {
+      "setting": [
+        "black seamless backdrop",
+        "near-black backdrop",
+        "dark charcoal backdrop",
+        "deep brown backdrop",
+        "raw concrete studio wall"
+      ],
+      "lighting": [
+        "single hard key from camera left with deep falloff",
+        "narrow spot from above",
+        "thin strip light as rim only",
+        "hard sidelight with negative fill",
+        "single cold key light",
+        "small hard source high and behind"
+      ],
+      "camera": ["85mm f/2", "50mm", "100mm macro", "80mm medium format"]
+    },
+    "Studio Colour and Gels": {
+      "setting": [
+        "black backdrop",
+        "pale pink paper sweep",
+        "split coral-and-lilac seamless",
+        "saturated fuchsia paper backdrop",
+        "cream paper sweep"
+      ],
+      "lighting": [
+        "magenta key with cyan fill",
+        "teal key and amber rim",
+        "orange key and deep blue rim",
+        "ring light with pink ambient fill",
+        "gobo shadow pattern cast from a bare strobe",
+        "green neon practical with cool fill"
+      ],
+      "camera": ["50mm", "35mm", "85mm"]
+    },
+    "Golden Hour Outdoor": {
+      "setting": [
+        "rooftop terrace at sunset",
+        "quiet city rooftop",
+        "courtyard with sandstone arches",
+        "hillside path",
+        "lakeside wall",
+        "park path under trees",
+        "weathered stone balcony"
+      ],
+      "lighting": [
+        "low warm sun as rim light",
+        "sunset backlight with lens flare",
+        "dappled golden light through foliage",
+        "hard late-afternoon sun casting long shadows"
+      ],
+      "camera": ["85mm f/1.8", "85mm f/2", "50mm", "35mm"]
+    },
+    "Coastal and Resort": {
+      "setting": [
+        "resort stone walkway",
+        "whitewashed cabana",
+        "quiet sea wall",
+        "villa terrace above the water",
+        "wooden pier",
+        "pale sand dunes"
+      ],
+      "lighting": [
+        "bright tropical sun with reflector fill",
+        "hard midday sun with crisp shadows",
+        "bright overcast coastal light",
+        "warm late-afternoon reflection off the water"
+      ],
+      "camera": ["85mm", "50mm", "35mm"]
+    },
+    "Traditional and Occasion": {
+      "setting": [
+        "carved sandstone haveli courtyard",
+        "temple corridor with stone pillars",
+        "courtyard with hanging marigold garlands",
+        "veranda lined with brass lanterns",
+        "handloom studio with hanging fabrics",
+        "marble pillar hall"
+      ],
+      "lighting": [
+        "warm afternoon light through jali screens",
+        "warm practical lamp light with cool ambient",
+        "raking sidelight revealing the textile weave",
+        "soft even daylight"
+      ],
+      "camera": ["50mm", "85mm", "100mm"]
+    },
+    "Street and Urban": {
+      "setting": [
+        "cobbled old-town street",
+        "painted concrete wall",
+        "night street under a sodium lamp",
+        "shopfront row with awnings",
+        "concrete car park",
+        "busy market lane",
+        "narrow alley with hanging wires"
+      ],
+      "lighting": [
+        "overcast diffused city light",
+        "blue-hour ambient with neon accent",
+        "wet-asphalt reflections under streetlight",
+        "hard midday sun",
+        "cool industrial light with one warm practical"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Film and Analog": {
+      "setting": [
+        "sunlit stucco wall",
+        "soft north-window studio",
+        "plain wall with on-camera flash",
+        "sunlit terrace",
+        "faded doorway"
+      ],
+      "lighting": [
+        "dappled afternoon light",
+        "soft window light",
+        "direct on-camera flash with harsh shadow",
+        "low sun flaring across the lens",
+        "warm tungsten practicals"
+      ],
+      "camera": ["35mm Portra 400", "80mm medium format", "6x6 instant film", "135mm long lens", "35mm Tri-X"]
+    },
+    "Motion and Composition": {
+      "setting": [
+        "seamless pale studio backdrop",
+        "long interior corridor",
+        "vast empty ballroom",
+        "spiral stone staircase",
+        "stone doorway",
+        "pale studio floor"
+      ],
+      "lighting": [
+        "strobe freeze with a wind machine",
+        "soft daylight from tall windows",
+        "shafts of light through a high window",
+        "hard single key with sharp shadow"
+      ],
+      "camera": ["50mm", "35mm", "24mm", "85mm", "100mm macro"]
+    },
+    "Seasonal and Mood": {
+      "setting": [
+        "stone archway in the rain",
+        "whitewashed wall under hard sun",
+        "rooftop at violet hour",
+        "candlelit interior",
+        "rain-streaked window",
+        "foggy garden path",
+        "lantern-lit terrace"
+      ],
+      "lighting": [
+        "cool overcast light with warm interior glow",
+        "cold blue daylight",
+        "warm flickering candlelight",
+        "soft ambient dusk",
+        "hard high sun"
+      ],
+      "camera": ["50mm f/1.4", "85mm", "35mm"]
+    },
+    "Morning Rooftop": {
+      "setting": [
+        "city rooftop at first light",
+        "terrace with hanging plants",
+        "balcony overlooking a quiet street",
+        "greenhouse terrace",
+        "hilltop with distant hills",
+        "apartment terrace with morning fog"
+      ],
+      "lighting": [
+        "soft low sun from the east",
+        "cool early mist with warm rim",
+        "white dawn light with long shadows",
+        "golden first light through glass"
+      ],
+      "camera": ["85mm", "50mm", "35mm"]
+    },
+    "Morning Garden": {
+      "setting": [
+        "walled garden with dew",
+        "rose garden at sunrise",
+        "mediterranean courtyard",
+        "botanical glasshouse",
+        "wildflower meadow edge",
+        "terraced planters"
+      ],
+      "lighting": [
+        "low golden sun through leaves",
+        "soft diffused morning haze",
+        "dappled light on stone paths",
+        "cool pale morning sky"
+      ],
+      "camera": ["85mm f/1.8", "50mm", "100mm macro"]
+    },
+    "Morning Kitchen": {
+      "setting": [
+        "open kitchen with marble counters",
+        "breakfast nook with windows",
+        "morning courtyard dining table",
+        "wooden pantry shelf",
+        "sunlit dining room",
+        "balcony breakfast table"
+      ],
+      "lighting": [
+        "warm window light with soft shadows",
+        "bright overhead with soft fill",
+        "morning sun across a table",
+        "low side light on a wooden surface"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Morning Market": {
+      "setting": [
+        "early vegetable market stall",
+        "open-air spice market",
+        "fruit market with crates",
+        "night-to-morning bakery street",
+        "coastal morning fish market",
+        "bookshop front on a quiet street"
+      ],
+      "lighting": [
+        "cool early daylight with warm practicals",
+        "bright diffused market light",
+        "warm shopfront glow at dawn",
+        "shallow morning light through awnings"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Morning Bath and Bedroom": {
+      "setting": [
+        "sunlit bathroom with stone tiles",
+        "bedroom with morning curtains",
+        "bathroom window with raindrops",
+        "walk-in dressing room",
+        "balcony off a bedroom",
+        "soft linen bedroom"
+      ],
+      "lighting": [
+        "cool window light with warm accents",
+        "soft morning sun through sheer fabric",
+        "low warm lamp with cool daylight",
+        "dawn light on a tiled wall"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Morning Riverbank": {
+      "setting": [
+        "riverbank at sunrise",
+        "quiet lake shore",
+        "creek with stepping stones",
+        "bridge over still water",
+        "pond with lily pads",
+        "harbor jetty at dawn"
+      ],
+      "lighting": [
+        "pink-orange sunrise sky",
+        "cool mist over water",
+        "low sun on the water",
+        "soft silver morning light"
+      ],
+      "camera": ["85mm", "50mm", "100mm"]
+    },
+    "Morning Mountain": {
+      "setting": [
+        "alpine meadow at dawn",
+        "rocky ridge path",
+        "snow-laden slope",
+        "forest trail in morning fog",
+        "lakeside mountain wall",
+        "high pass with a winding road"
+      ],
+      "lighting": [
+        "first light on peaks",
+        "cool blue shadow with warm rim",
+        "low sun through a valley",
+        "soft overcast dawn"
+      ],
+      "camera": ["85mm", "70-200mm", "35mm"]
+    },
+    "Morning Beach": {
+      "setting": [
+        "empty shoreline at dawn",
+        "dune grass at low tide",
+        "pier head at sunrise",
+        "rocky cove at morning light",
+        "boardwalk at first light",
+        "sandy path to the water"
+      ],
+      "lighting": [
+        "soft pastel sunrise",
+        "cool sea haze with warm horizon",
+        "low sun on wet sand",
+        "bright overcast dawn"
+      ],
+      "camera": ["85mm", "50mm", "35mm"]
+    },
+    "Morning Desert": {
+      "setting": [
+        "sand dunes at sunrise",
+        "rocky desert wash",
+        "cactus field at dawn",
+        "salt flat under pale sky",
+        "oasis with palms at first light",
+        "desert road at dawn"
+      ],
+      "lighting": [
+        "warm low sun over sand",
+        "cool blue dawn with a bright horizon",
+        "long shadows on rippled sand",
+        "soft hazy morning light"
+      ],
+      "camera": ["85mm", "50mm", "24mm"]
+    },
+    "Morning Field": {
+      "setting": [
+        "wheat field at sunrise",
+        "sunflower patch",
+        "barley rows",
+        "orchard in morning light",
+        "hillside pasture",
+        "cornfield edge"
+      ],
+      "lighting": [
+        "low warm sun across rows",
+        "soft morning overcast",
+        "dappled light through trees",
+        "golden backlight on stalks"
+      ],
+      "camera": ["85mm", "50mm", "35mm"]
+    },
+    "Morning Studio": {
+      "setting": [
+        "studio with north-facing window",
+        "white cyclorama at dawn",
+        "paper sweep in soft light",
+        "dark studio with a single window",
+        "minimal set with one wall",
+        "textured paper backdrop"
+      ],
+      "lighting": [
+        "soft window light with a reflector",
+        "single hard window with falloff",
+        "low warm fill with cool ambient",
+        "clean even daylight"
+      ],
+      "camera": ["85mm f/2", "100mm", "50mm"]
+    },
+    "Morning Balcony City": {
+      "setting": [
+        "high-rise balcony with skyline",
+        "glass-railed terrace",
+        "rooftop with planters",
+        "apartment ledge over the street",
+        "open-air balcony in the rain haze",
+        "sunlit stairwell window"
+      ],
+      "lighting": [
+        "soft morning sun with city haze",
+        "cool daylight with warm reflections",
+        "low sun across glass",
+        "bright diffused urban light"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Morning Courtyard": {
+      "setting": [
+        "courtyard with a well",
+        "sunken courtyard with pots",
+        "courtyard with jali screens",
+        "cloister garden",
+        "patio with climbing vines",
+        "courtyard of an old house"
+      ],
+      "lighting": [
+        "morning sun into the courtyard",
+        "soft filtered light through a colonnade",
+        "warm low sun on stone",
+        "bright even daylight"
+      ],
+      "camera": ["50mm", "85mm", "35mm"]
+    },
+    "Morning Forest": {
+      "setting": [
+        "pine forest at first light",
+        "misty birch grove",
+        "fern path",
+        "old-growth woodland",
+        "forest clearing with a stream",
+        "mossy fallen logs"
+      ],
+      "lighting": [
+        "soft sun shafts through canopy",
+        "cool blue forest light",
+        "warm low sun between trunks",
+        "diffused morning haze"
+      ],
+      "camera": ["35mm", "50mm", "100mm macro"]
+    },
+    "Morning Canal": {
+      "setting": [
+        "canal with stone bridges",
+        "narrow waterway in an old town",
+        "dockyard with boats",
+        "canal lined with trees",
+        "quiet lock gate",
+        "wharf at sunrise"
+      ],
+      "lighting": [
+        "low sun on the water",
+        "cool morning mist over the canal",
+        "warm reflections on stone",
+        "soft overcast daylight"
+      ],
+      "camera": ["50mm", "85mm", "35mm"]
+    },
+    "Morning Winery": {
+      "setting": [
+        "vineyard row at sunrise",
+        "stone winery cellar doorway",
+        "barrel room with high windows",
+        "garden with grapevines",
+        "farmhouse terrace among vines",
+        "trellis walk"
+      ],
+      "lighting": [
+        "low warm sun through vines",
+        "soft morning light in the cellar",
+        "cool shade with a warm rim",
+        "bright diffused daylight"
+      ],
+      "camera": ["85mm", "50mm", "35mm"]
+    },
+    "Morning Café": {
+      "setting": [
+        "outdoor café terrace",
+        "corner café with big windows",
+        "bookshop café",
+        "coffee stand on a quiet corner",
+        "patio with umbrellas",
+        "bakery front"
+      ],
+      "lighting": [
+        "soft morning sun on the terrace",
+        "warm interior with cool street light",
+        "low side light on a table",
+        "bright diffused daylight"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Morning Sports": {
+      "setting": [
+        "outdoor court at dawn",
+        "running track before sunrise",
+        "beach volleyball court",
+        "garden tennis court",
+        "rooftop basketball court",
+        "open field with goalposts"
+      ],
+      "lighting": [
+        "low warm sun on the court",
+        "cool early light with long shadows",
+        "bright overcast morning",
+        "sun glare across the surface"
+      ],
+      "camera": ["24mm", "35mm", "85mm"]
+    },
+    "Morning Petals": {
+      "setting": [
+        "flower market at dawn",
+        "peony garden",
+        "hibiscus courtyard",
+        "hydrangea hedge",
+        "tulips in a walled bed",
+        "lotus pond at first light"
+      ],
+      "lighting": [
+        "soft morning light on petals",
+        "warm backlight on blooms",
+        "cool shade with a bright rim",
+        "hazy pastel dawn"
+      ],
+      "camera": ["100mm macro", "85mm", "50mm"]
+    },
+    "Morning Skate": {
+      "setting": [
+        "concrete skate park at dawn",
+        "empty plaza with a fountain",
+        "rooftop ledge",
+        "underpass with afternoon glow",
+        "sidewalk with a low wall",
+        "parking structure ramp"
+      ],
+      "lighting": [
+        "low sun on concrete",
+        "cool early light with warm practicals",
+        "soft overcast morning",
+        "long shadows on pavement"
+      ],
+      "camera": ["24mm", "35mm", "85mm"]
+    },
+    "Morning Library": {
+      "setting": [
+        "library reading room",
+        "old bookshop with tall shelves",
+        "archive room with wooden shelves",
+        "sunlit study",
+        "library steps",
+        "reading nook by a window"
+      ],
+      "lighting": [
+        "warm afternoon-light through tall windows",
+        "soft window light on wood",
+        "low lamp with cool daylight",
+        "bright even daylight"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Morning Train": {
+      "setting": [
+        "train platform at dawn",
+        "railway carriage window",
+        "station concourse",
+        "coffee stand on a platform",
+        "trackside bench",
+        "overhead station sign"
+      ],
+      "lighting": [
+        "low sun through the canopy",
+        "cool platform light with warm lamps",
+        "soft dawn light on glass",
+        "bright overcast morning"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Night Rooftop": {
+      "setting": [
+        "city rooftop at night",
+        "terrace with string lights",
+        "balcony overlooking a lit street",
+        "rooftop with a small fire pit",
+        "parking garage roof",
+        "garden terrace at night"
+      ],
+      "lighting": [
+        "warm string lights with cool city ambient",
+        "practicals with deep falloff",
+        "soft blue city glow",
+        "lantern light with dark surroundings"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Night Street": {
+      "setting": [
+        "rain-slicked street at night",
+        "alley with neon signs",
+        "night market lane",
+        "bridge over a lit river",
+        "empty avenue under streetlights",
+        "old-town lane with lanterns"
+      ],
+      "lighting": [
+        "neon reflections on wet pavement",
+        "warm streetlamp with cool ambient",
+        "string-light bokeh",
+        "blue-hour sky with a single practical"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Night Rooftop Pool": {
+      "setting": [
+        "rooftop pool at night",
+        "infinity pool overlooking the city",
+        "plunge pool with candles",
+        "pool terrace with lounge chairs",
+        "covered pool hall",
+        "lakeside pool at night"
+      ],
+      "lighting": [
+        "underwater pool lights with city glow",
+        "candlelight with cool ambient",
+        "warm lamps with deep shadow",
+        "moonlight on water"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Night Terrace": {
+      "setting": [
+        "dining terrace under a pergola",
+        "garden terrace with lanterns",
+        "balcony with a view of the skyline",
+        "courtyard with a fountain",
+        "veranda with a sliding door",
+        "terrace with a low wall"
+      ],
+      "lighting": [
+        "warm string lights with cool night ambient",
+        "candlelight with soft fill",
+        "fountain light with deep shadow",
+        "moonlight and one practical"
+      ],
+      "camera": ["50mm", "85mm", "35mm"]
+    },
+    "Night Studio": {
+      "setting": [
+        "black seamless studio",
+        "dark cyclorama with a smoke haze",
+        "raw concrete studio",
+        "paper backdrop under a single light",
+        "empty studio floor",
+        "small set with one wall"
+      ],
+      "lighting": [
+        "single hard key with a rim light",
+        "practicals with negative fill",
+        "low warm lamp with cool backlight",
+        "soft ambient with a hard edge"
+      ],
+      "camera": ["85mm", "100mm", "50mm"]
+    },
+    "Night Beach": {
+      "setting": [
+        "empty shoreline at night",
+        "pier with lamps",
+        "dune path at night",
+        "rocky cove under stars",
+        "boardwalk after dark",
+        "sands reflecting a lantern"
+      ],
+      "lighting": [
+        "moonlight with a warm practical",
+        "beach lights with cool surf",
+        "lantern glow on wet sand",
+        "starlight with a distant streetlight"
+      ],
+      "camera": ["85mm", "50mm", "35mm"]
+    },
+    "Night Desert": {
+      "setting": [
+        "dunes under stars",
+        "desert road at night",
+        "rocky flat with a campfire",
+        "oasis under a lantern",
+        "empty highway with a distant light",
+        "cactus field at night"
+      ],
+      "lighting": [
+        "moonlight on sand",
+        "campfire with deep shadow",
+        "distant highway lights",
+        "starlight with a single practical"
+      ],
+      "camera": ["85mm", "50mm", "24mm"]
+    },
+    "Night Forest": {
+      "setting": [
+        "forest path under lanterns",
+        "clearing with a fire",
+        "misty grove at night",
+        "riverbank with a lantern",
+        "tree line with a distant window",
+        "mossy floor under stars"
+      ],
+      "lighting": [
+        "lantern light with cool ambient",
+        "firelight with deep falloff",
+        "moonlight through canopy",
+        "a single warm practical"
+      ],
+      "camera": ["35mm", "50mm", "100mm macro"]
+    },
+    "Night Market": {
+      "setting": [
+        "night food market",
+        "lantern-lit bazaar",
+        "street food stall row",
+        "night market with awnings",
+        "harbor market at night",
+        "indoor night market corridor"
+      ],
+      "lighting": [
+        "warm stall bulbs with cool ambient",
+        "neon signs with wet reflections",
+        "string lights with deep shadow",
+        "mixed practicals"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Night Window": {
+      "setting": [
+        "curtains against a lit window",
+        "balcony door at night",
+        "room with city lights outside",
+        "bathroom window with rain",
+        "study with a lamp",
+        "bedroom with a night light"
+      ],
+      "lighting": [
+        "warm lamp with cool city outside",
+        "streetlight through glass",
+        "candlelight with a faint exterior glow",
+        "moonlight with one lamp"
+      ],
+      "camera": ["50mm", "85mm", "35mm"]
+    },
+    "Night Library": {
+      "setting": [
+        "library after closing",
+        "reading room with a single lamp",
+        "archive with warm lights",
+        "bookshop at night",
+        "study with a desk lamp",
+        "stairwell with a lantern"
+      ],
+      "lighting": [
+        "warm desk lamp with cool ambient",
+        "practicals with deep falloff",
+        "moonlight through a high window",
+        "a single warm source"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Night Train": {
+      "setting": [
+        "night train carriage",
+        "station platform late at night",
+        "overhead metro platform",
+        "late-night bus stop",
+        "railway underpass",
+        "empty waiting hall"
+      ],
+      "lighting": [
+        "fluorescent practicals with warm accents",
+        "streetlight through glass",
+        "a single reading lamp",
+        "cool ambient with a warm source"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Night Dance": {
+      "setting": [
+        "empty dance studio",
+        "ballroom with a chandelier",
+        "rehearsal hall with mirrors",
+        "stage with a single spotlight",
+        "rooftop dance space",
+        "corridor with tall windows"
+      ],
+      "lighting": [
+        "strobe with a spotlight",
+        "practicals with deep shadow",
+        "soft ambient with a hard rim",
+        "moonlight through a window"
+      ],
+      "camera": ["50mm", "85mm", "24mm"]
+    },
+    "Night Poolside": {
+      "setting": [
+        "poolside cabana at night",
+        "hotel terrace with a pool",
+        "garden pool with lanterns",
+        "resort pool after dark",
+        "covered pool area",
+        "lakeside deck at night"
+      ],
+      "lighting": [
+        "pool lights with warm lounge lamps",
+        "candlelight with cool ambient",
+        "string lights with deep shadow",
+        "moonlight on water"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Night Market Street": {
+      "setting": [
+        "narrow market lane at night",
+        "food alley with lanterns",
+        "bazaar street with hanging bulbs",
+        "canal bank with a night market",
+        "old-town square under lights",
+        "market doorway with warm glow"
+      ],
+      "lighting": [
+        "hanging bulbs with wet reflections",
+        "warm stall lights with cool ambient",
+        "neon accents with deep shadow",
+        "lantern glow on stone"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Night Balcony": {
+      "setting": [
+        "high-rise balcony at night",
+        "terrace with a railing",
+        "garden balcony with plants",
+        "roof ledge above the city",
+        "apartment balcony with a view",
+        "covered balcony with a door"
+      ],
+      "lighting": [
+        "city glow with a warm practical",
+        "lantern light with cool ambient",
+        "moonlight with a lamp",
+        "string lights with deep shadow"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Night Car Park": {
+      "setting": [
+        "empty parking garage",
+        "open-air car park at night",
+        "loading dock with lights",
+        "multi-level ramp",
+        "courtyard car park with a lamp",
+        "service corridor"
+      ],
+      "lighting": [
+        "fluorescent practicals with deep shadow",
+        "one overhead lamp with pools of light",
+        "neon accent with cool ambient",
+        "moonlight on asphalt"
+      ],
+      "camera": ["24mm", "35mm", "50mm"]
+    },
+    "Night Cafe": {
+      "setting": [
+        "late-night café window",
+        "small coffee bar at night",
+        "bookshop café after hours",
+        "terrace café with lamps",
+        "bakery corner at night",
+        "corner booth"
+      ],
+      "lighting": [
+        "warm interior lamps with cool street light",
+        "practicals with deep falloff",
+        "window glow with a warm interior",
+        "a single pendant light"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Night Rain": {
+      "setting": [
+        "rain-soaked street at night",
+        "window with rain and city light",
+        "covered walkway in the rain",
+        "terrace under an awning",
+        "railway platform in the rain",
+        "garden path after rain"
+      ],
+      "lighting": [
+        "streetlight with rain haze",
+        "warm interior glow with cool rain",
+        "neon reflections with deep shadow",
+        "lamp light on wet surfaces"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    },
+    "Night Market Hall": {
+      "setting": [
+        "indoor market hall at night",
+        "arched market corridor",
+        "food hall with hanging lights",
+        "covered bazaar",
+        "storage hall with a warm bulb",
+        "open courtyard market"
+      ],
+      "lighting": [
+        "hanging practicals with deep shadow",
+        "warm bulbs with cool ambient",
+        "neon accents",
+        "moonlight through an opening"
+      ],
+      "camera": ["24mm", "35mm", "50mm"]
+    },
+    "Night Balcony Pool": {
+      "setting": [
+        "balcony with a plunge pool at night",
+        "terrace pool with lights",
+        "garden pool under a pergola",
+        "rooftop plunge pool",
+        "private pool deck",
+        "covered pool terrace"
+      ],
+      "lighting": [
+        "underwater lights with warm lamps",
+        "candlelight with cool ambient",
+        "moonlight on water with one practical",
+        "string lights with deep shadow"
+      ],
+      "camera": ["35mm", "50mm", "85mm"]
+    }
+  }
+}
