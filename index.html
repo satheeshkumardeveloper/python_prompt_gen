@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prompt Studio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top left, #312e81 0%, #0f172a 45%, #020617 100%);
+      background-attachment: fixed;
+    }
+    .glass {
+      background: rgba(15, 23, 42, 0.6);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.15);
+      border-radius: 1.25rem;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    }
+    .cmd-input { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .output { background: #020617; border-radius: .75rem; max-height: 280px; overflow: auto; font-size: .85rem; white-space: pre-wrap; }
+    .table-wrap { max-height: 480px; overflow: auto; }
+    .table-wrap thead th { position: sticky; top: 0; background: #1e293b; z-index: 1; white-space: nowrap; }
+    .table-wrap td { min-width: 120px; max-width: 420px; }
+    .table-wrap th.idx, .table-wrap td.idx { min-width: 0; width: 1%; color: #94a3b8; }
+    .split-row td { background: rgba(99, 102, 241, .15); color: #a5b4fc; text-align: center; letter-spacing: .15em; text-transform: uppercase; font-size: .75rem; border-top: 1px dashed #6366f1; border-bottom: 1px dashed #6366f1; }
+  </style>
+</head>
+<body>
+<nav class="navbar border-bottom border-secondary-subtle mb-4">
+  <div class="container">
+    <span class="navbar-brand fw-semibold">Prompt Studio</span>
+    <div class="d-flex align-items-center gap-2">
+      <a href="/edit" class="btn btn-sm btn-outline-light rounded-pill px-3">Edit JSON</a>
+      <span class="badge rounded-pill text-bg-primary">Prompt-3.0.py</span>
+    </div>
+  </div>
+</nav>
+
+<main class="container pb-5">
+  <section class="glass p-4 p-md-5 mb-4">
+    <h1 class="h4 fw-semibold mb-1">Generate prompts</h1>
+    <p class="text-secondary mb-4">Enter the prompt count and split size, then run.</p>
+
+    <form id="runForm" autocomplete="off">
+      <div class="row g-3 align-items-end">
+        <div class="col-md-3">
+          <label for="promptCount" class="form-label small text-secondary text-uppercase">Prompt</label>
+          <input id="promptCount" type="number" min="1" value="10" required class="form-control form-control-lg">
+        </div>
+        <div class="col-md-3">
+          <label for="splitCount" class="form-label small text-secondary text-uppercase">Split</label>
+          <input id="splitCount" type="number" min="0" placeholder="Off" class="form-control form-control-lg">
+        </div>
+        <div class="col-md-4">
+          <label for="dataFile" class="form-label small text-secondary text-uppercase">Data file</label>
+          <select id="dataFile" class="form-select form-select-lg"></select>
+        </div>
+        <div class="col-md-2">
+          <button id="runBtn" class="btn btn-primary btn-lg w-100" type="submit">
+            <span id="spinner" class="spinner-border spinner-border-sm d-none" aria-hidden="true"></span>
+            Run
+          </button>
+        </div>
+      </div>
+      <div class="form-text mt-2">Split adds a blank row every N prompts. Leave it empty for none.</div>
+    </form>
+
+    <div id="status" class="alert rounded-3 mt-4 mb-0 d-none" role="alert"></div>
+    <pre id="output" class="output p-3 mt-3 mb-0 d-none"></pre>
+  </section>
+
+  <section class="glass p-4 p-md-5 mb-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <div>
+        <h2 class="h5 fw-semibold mb-0">CSV files</h2>
+        <small id="csvCount" class="text-secondary">Loading...</small>
+      </div>
+      <button id="refreshBtn" class="btn btn-outline-light btn-sm rounded-pill px-3" type="button">Refresh</button>
+    </div>
+    <div id="csvList" class="list-group list-group-flush"></div>
+    <p id="csvEmpty" class="text-secondary text-center py-4 mb-0 d-none">No CSV files yet.</p>
+  </section>
+
+  <section id="previewCard" class="glass p-4 p-md-5 d-none">
+    <div class="d-flex justify-content-between align-items-center mb-3 gap-3 flex-wrap">
+      <h2 id="previewTitle" class="h5 fw-semibold mb-0"></h2>
+      <a id="downloadLink" class="btn btn-sm btn-outline-info rounded-pill px-3" download>Download</a>
+    </div>
+    <div class="table-responsive table-wrap rounded-3 border border-secondary-subtle">
+      <table id="previewTable" class="table table-dark table-hover table-sm align-middle mb-0"></table>
+    </div>
+    <div id="previewMeta" class="small text-secondary mt-2"></div>
+  </section>
+</main>
+
+<script>
+  const $ = (sel) => document.querySelector(sel);
+  const runForm = $('#runForm');
+  const promptCount = $('#promptCount');
+  const splitCount = $('#splitCount');
+  const dataFile = $('#dataFile');
+  const runBtn = $('#runBtn');
+  const spinner = $('#spinner');
+  const statusBox = $('#status');
+  const output = $('#output');
+  const csvList = $('#csvList');
+  const csvCount = $('#csvCount');
+  const csvEmpty = $('#csvEmpty');
+  const previewCard = $('#previewCard');
+  const previewTable = $('#previewTable');
+
+  function showStatus(type, text) {
+    statusBox.className = `alert alert-${type} rounded-3 mt-4 mb-0`;
+    statusBox.textContent = text;
+  }
+
+  function setBusy(busy) {
+    runBtn.disabled = busy;
+    promptCount.disabled = busy;
+    splitCount.disabled = busy;
+    dataFile.disabled = busy;
+    spinner.classList.toggle('d-none', !busy);
+  }
+
+  function formatSize(bytes) {
+    if (bytes < 1024) return `${bytes} B`;
+    if (bytes < 1048576) return `${(bytes / 1024).toFixed(1)} KB`;
+    return `${(bytes / 1048576).toFixed(1)} MB`;
+  }
+
+  async function getJson(url, options) {
+    const res = await fetch(url, options);
+    let data;
+    try {
+      data = await res.json();
+    } catch {
+      throw new Error(`Server returned ${res.status} without JSON. Restart prompt_web.py and reload the page.`);
+    }
+    if (!res.ok) throw new Error(data.error || res.statusText);
+    return data;
+  }
+
+  async function loadDataFiles() {
+    const previous = dataFile.value;
+    const files = await getJson('/api/json');
+    dataFile.replaceChildren(...files.map((name) => new Option(name, name)));
+    const preferred = [previous, 'highlight.json'].find((name) => files.includes(name));
+    if (preferred) dataFile.value = preferred;
+  }
+
+  async function loadCsvs() {
+    const files = await getJson('/api/csv');
+    csvList.replaceChildren();
+    csvCount.textContent = `${files.length} file(s) found`;
+    csvEmpty.classList.toggle('d-none', files.length > 0);
+
+    for (const f of files) {
+      const item = document.createElement('div');
+      item.className = 'list-group-item bg-transparent text-light d-flex flex-wrap justify-content-between align-items-center gap-2 py-3 px-0 border-secondary-subtle';
+
+      const info = document.createElement('div');
+      const name = document.createElement('div');
+      name.className = 'fw-semibold font-monospace';
+      name.textContent = f.name;
+      const meta = document.createElement('small');
+      meta.className = 'text-secondary';
+      meta.textContent = `${f.modified} · ${formatSize(f.size)}`;
+      info.append(name, meta);
+
+      const actions = document.createElement('div');
+      actions.className = 'd-flex align-items-center gap-2';
+      const badge = document.createElement('span');
+      badge.className = 'badge rounded-pill text-bg-secondary';
+      badge.textContent = `${f.rows} rows`;
+      const view = document.createElement('button');
+      view.type = 'button';
+      view.className = 'btn btn-sm btn-outline-light rounded-pill px-3';
+      view.textContent = 'View';
+      view.addEventListener('click', () => loadPreview(f.name).catch((err) => showStatus('danger', err.message)));
+      const download = document.createElement('a');
+      download.className = 'btn btn-sm btn-outline-info rounded-pill px-3';
+      download.href = `/files/${encodeURIComponent(f.name)}`;
+      download.download = f.name;
+      download.textContent = 'Download';
+      const del = document.createElement('button');
+      del.type = 'button';
+      del.className = 'btn btn-sm btn-outline-danger rounded-pill px-3';
+      del.textContent = 'Delete';
+      del.addEventListener('click', () => deleteCsv(f.name));
+      actions.append(badge, view, download, del);
+
+      item.append(info, actions);
+      csvList.append(item);
+    }
+  }
+
+  async function deleteCsv(name) {
+    if (!confirm(`Delete ${name}? This cannot be undone.`)) return;
+    try {
+      await getJson(`/api/csv/${encodeURIComponent(name)}`, { method: 'DELETE' });
+      if ($('#previewTitle').textContent === name) previewCard.classList.add('d-none');
+      showStatus('success', `Deleted ${name}`);
+      await loadCsvs();
+    } catch (err) {
+      showStatus('danger', err.message);
+    }
+  }
+
+  async function loadPreview(name) {
+    const data = await getJson(`/api/csv/${encodeURIComponent(name)}`);
+    $('#previewTitle').textContent = data.name;
+    $('#downloadLink').href = `/files/${encodeURIComponent(data.name)}`;
+
+    previewTable.replaceChildren();
+    const headRow = previewTable.createTHead().insertRow();
+    const indexHead = document.createElement('th');
+    indexHead.className = 'idx';
+    indexHead.textContent = '#';
+    headRow.append(indexHead);
+    for (const h of data.headers) {
+      const th = document.createElement('th');
+      th.textContent = h;
+      headRow.append(th);
+    }
+
+    const tbody = previewTable.createTBody();
+    let index = 0;
+    let splits = 0;
+    for (const row of data.rows) {
+      const tr = tbody.insertRow();
+      if (row.length === 0) {
+        splits++;
+        tr.className = 'split-row';
+        const td = tr.insertCell();
+        td.colSpan = data.headers.length + 1;
+        td.textContent = 'Split break';
+        continue;
+      }
+      index++;
+      const idx = tr.insertCell();
+      idx.className = 'idx';
+      idx.textContent = index;
+      for (const cell of row) tr.insertCell().textContent = cell;
+    }
+
+    $('#previewMeta').textContent = `${index} row(s), ${data.headers.length} column(s), ${splits} split break(s)`;
+    previewCard.classList.remove('d-none');
+    previewCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  runForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!dataFile.value) {
+      showStatus('danger', 'No JSON data file found in this folder.');
+      return;
+    }
+    const args = ['-p', promptCount.value];
+    if (splitCount.value) args.push('-s', splitCount.value);
+    args.push('-d', dataFile.value);
+    setBusy(true);
+    output.classList.add('d-none');
+    try {
+      const data = await getJson('/api/run', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ args }),
+      });
+      const ok = data.returncode === 0;
+      showStatus(ok ? 'success' : 'danger', ok ? `Done: ${data.command}` : `Failed (exit ${data.returncode}): ${data.command}`);
+      output.textContent = [data.stdout, data.stderr].filter(Boolean).join('\n').trim() || '(no output)';
+      output.classList.remove('d-none');
+
+      await loadCsvs();
+      const written = data.stdout.match(/wrote \d+ prompts to (\S+)/);
+      if (ok && written) await loadPreview(written[1]);
+    } catch (err) {
+      showStatus('danger', err.message);
+    } finally {
+      setBusy(false);
+    }
+  });
+
+  const refreshAll = () => Promise.all([loadDataFiles(), loadCsvs()]);
+  $('#refreshBtn').addEventListener('click', () => refreshAll().catch((err) => showStatus('danger', err.message)));
+
+  refreshAll().catch((err) => showStatus('danger', err.message));
+</script>
+</body>
+</html>

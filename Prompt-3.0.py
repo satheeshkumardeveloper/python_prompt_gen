@@ -11,17 +11,26 @@ rng = random.SystemRandom()
 DB_FILE = Path(__file__).with_name("prompts.db")
 MAX_TRIES = 10_000
 
-DATA = json.loads(Path(__file__).with_name("highlight.json").read_text(encoding="utf-8"))
-CHARACTER = DATA["character"]
-NEGATIVE = DATA["negative"]
-PARAMS = DATA["params"]
-leads = DATA["leads"]
-blouses = DATA["blouses"]
-petticoats = DATA["petticoats"]
-locations = DATA["locations"]
-midriffs = DATA["midriffs"]
-poses = DATA["poses"]
-CATEGORIES = DATA["categories"]
+DATA_DIR = Path(__file__).resolve().parent
+DEFAULT_DATA = "highlight.json"
+
+
+def load_data(name):
+    global CHARACTER, NEGATIVE, PARAMS, leads, blouses, petticoats, locations, midriffs, poses, CATEGORIES
+    data = json.loads((DATA_DIR / name).read_text(encoding="utf-8"))
+    CHARACTER = data["character"]
+    NEGATIVE = data["negative"]
+    PARAMS = data["params"]
+    leads = data["leads"]
+    blouses = data["blouses"]
+    petticoats = data["petticoats"]
+    locations = data["locations"]
+    midriffs = data["midriffs"]
+    poses = data["poses"]
+    CATEGORIES = data["categories"]
+
+
+load_data(DEFAULT_DATA)
 CORE_COLUMNS = ["id", "category", "location", "prompt"]
 ALL_COLUMNS = ["id", "category", "location", "character", "negative", "params", "prompt"]
 
@@ -111,7 +120,7 @@ if __name__ == "__main__":
             "  Delete prompts.db to reset.\n"
             "\n"
             "editing the content:\n"
-            "  Prompt data lives in highlight.json next to this script.\n"
+            "  Prompt data lives in the JSON file given with -d (default highlight.json), next to this script.\n"
             "  Edit it and the next run picks up the changes."
         ),
     )
@@ -127,11 +136,18 @@ if __name__ == "__main__":
                              "Default: prompt")
     parser.add_argument("-a", "--all", action="store_true",
                         help="write all columns (default: prompt only)")
+    parser.add_argument("-d", "--data", default=DEFAULT_DATA, metavar="FILE",
+                        help="JSON file with the prompt content, next to this script "
+                             "(default: highlight.json)")
     args = parser.parse_args()
     if args.prompts <= 0:
         parser.error("--prompts must be a positive number")
     if args.split < 0:
         parser.error("--split must be a positive number")
+    try:
+        load_data(args.data)
+    except (OSError, KeyError, ValueError) as e:
+        parser.error(f"cannot load {args.data}: {e}")
 
     columns = ALL_COLUMNS if args.all else ["prompt"]
     if args.only is not None:

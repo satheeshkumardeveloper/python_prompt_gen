@@ -1,0 +1,118 @@
+{
+  "character": "same adult woman, 28 years old, warm brown skin, oval face, thick dark eyebrows, almond eyes, long single braid over one shoulder, small gold jhumkas, gold choker, slender athletic build",
+  "negative": "extra fingers, fused fingers, deformed hands, warped limbs, extra limbs, asymmetric eyes, plastic skin, oversaturated, watermark, text, logo, blurry, low-res, jpeg artifacts, cropped head, distorted anatomy, cartoon, illustration, 3d render, nudity, sheer transparency, lingerie-only styling",
+  "params": "--ar 4:5 --s 250 | steps 30-40 | CFG 5-7 (SDXL) / 3.5 (Flux) | DPM++ 2M Karras",
+  "leads": [
+    "Sultry Glamour Editorial Photograph",
+    "Sensual Luxury Fashion Photograph",
+    "Alluring High-Fashion Editorial",
+    "Seductive Cinematic Portrait",
+    "Provocative Glamour Photography",
+    "Intimate Luxury Editorial Photograph",
+    "Tempting Studio Fashion Portrait",
+    "Captivating Sensual Fashion Editorial",
+    "Bold Glamour Campaign Photograph",
+    "Enchanting Midnight Fashion Editorial"
+  ],
+  "blouses": [
+    "Deep-Plunge Halter Neck Top",
+    "Wide Scoop-Neck Fitted Top",
+    "Deep V-Neck Crop Top",
+    "Plunging Sweetheart-Neck Top",
+    "Low-Cut Cowl-Neck Top",
+    "Deep Square-Neck Fitted Top",
+    "Strapless Plunge-Bustier Top",
+    "Off-Shoulder Sweetheart Top",
+    "Deep U-Neck Sleeveless Top",
+    "Plunging Surplice-Wrap Top"
+  ],
+  "petticoats": [
+    "Raw-Silk Micro Mini Shorts",
+    "Satin Silk Hot Pants",
+    "Low-Rise Silk Mini Skirt",
+    "Silk Boxer Shorts",
+    "Raw-Silk Mini Bloomers",
+    "Silk Hipster Briefs",
+    "Satin High-Cut Briefs",
+    "Silk Tie-Side Shorts",
+    "Low-Waist Silk Tap Pants",
+    "Silk Mini Skort"
+  ],
+  "locations": [
+    "Luxury Hotel Suite",
+    "Private Poolside",
+    "Moonlit Beach",
+    "Elegant Dressing Room",
+    "Velvet Lounge",
+    "Glass-Walled Penthouse",
+    "Romantic Candlelit Room",
+    "Tropical Courtyard",
+    "Luxury Bathroom",
+    "Secluded Forest Retreat"
+  ],
+  "midriffs": [
+    "complete bare midriff, the whole stomach exposed above the low-rise waistband"
+  ],
+  "poses": [
+    "Hinging deeply at the hips, back straight, both hands resting on the thighs.",
+    "Upper body lowered almost parallel to the floor, hands reaching toward the ankles.",
+    "Deep hip hinge with knees slightly bent and palms resting on the knees.",
+    "Torso folded forward from the hips, arms extended straight downward.",
+    "Hip-fold posture with both hands gripping the lower legs.",
+    "Deep forward hinge with elbows resting on the thighs and head lifted.",
+    "Upper body leaning forward with hands placed on a nearby support.",
+    "Hip hinge with one leg extended slightly backward and both arms reaching forward.",
+    "Deep waist fold with hands clasped behind the back.",
+    "Forward hip hinge with feet apart, back straight and fingertips touching the floor."
+  ],
+  "categories": {
+    "Sensual Glamour Editorial": {
+      "setting": [
+        "dark charcoal seamless backdrop",
+        "deep burgundy studio backdrop",
+        "black velvet background",
+        "warm chocolate-brown backdrop",
+        "moody amber-toned studio",
+        "soft champagne backdrop"
+      ],
+      "lighting": [
+        "dramatic softbox lighting with gentle shadows",
+        "warm side lighting highlighting facial features",
+        "soft beauty-dish lighting",
+        "low-key cinematic lighting",
+        "golden rim lighting",
+        "diffused spotlight with subtle fill"
+      ],
+      "camera": [
+        "85mm f/1.8",
+        "50mm f/1.4",
+        "100mm portrait lens",
+        "80mm medium format",
+        "85mm f/2.8"
+      ]
+    },
+    "Midnight Glamour Editorial": {
+      "setting": [
+        "black satin backdrop",
+        "dark velvet studio",
+        "moody burgundy background",
+        "luxury hotel-inspired set",
+        "deep plum backdrop"
+      ],
+      "lighting": [
+        "warm cinematic side lighting",
+        "soft golden highlights",
+        "dramatic Rembrandt lighting",
+        "subtle backlighting",
+        "low-key beauty lighting"
+      ],
+      "camera": [
+        "85mm f/1.8",
+        "50mm f/1.4",
+        "100mm",
+        "80mm medium format",
+        "85mm f/2"
+      ]
+    }
+  }
+}
