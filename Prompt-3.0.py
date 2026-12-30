@@ -101,17 +101,18 @@ if __name__ == "__main__":
         ),
         epilog=(
             "examples:\n"
-            "  python3 Prompt-3.0.py                 10 prompts, prompt column only (default)\n"
+            "  python3 Prompt-3.0.py                 10 prompts (default)\n"
             "  python3 Prompt-3.0.py -p 100          100 prompts\n"
             "  python3 Prompt-3.0.py -p 100 -s 24    100 prompts, blank row after every 24\n"
             "  python3 Prompt-3.0.py -p 100 -a       100 prompts, all columns\n"
-            "  python3 Prompt-3.0.py -p 100 -o       100 prompts, only id, category, location, prompt\n"
+            "  python3 Prompt-3.0.py -p 100 -o       100 prompts, core columns\n"
             "  python3 Prompt-3.0.py -o id prompt    only id and prompt (also: -o id,prompt)\n"
             "\n"
             "output:\n"
             "  A CSV named prompts_<DD-MM-YYYY>_<time>.csv is written to the current folder.\n"
             "  Default columns: prompt. With -a: " + ", ".join(ALL_COLUMNS) + ".\n"
             "  With -o: only the columns you list, in the order given.\n"
+            "  The prompt header includes the JSON source filename, e.g. prompt(highlight-02.json).\n"
             "  A bare -o means: " + ", ".join(CORE_COLUMNS) + ".\n"
             "  A file created in the same minute gets a -2, -3 suffix.\n"
             "\n"
@@ -155,7 +156,6 @@ if __name__ == "__main__":
         unknown = [c for c in columns if c not in ALL_COLUMNS]
         if unknown:
             parser.error(f"unknown column(s): {', '.join(unknown)} (choose from: {', '.join(ALL_COLUMNS)})")
-
     conn = open_db()
     rows = build(conn, args.prompts)
     stamp = datetime.now().strftime("%d-%m-%Y_") + datetime.now().strftime("%I%p").lstrip("0") + "-" + datetime.now().strftime("%M") + "M"
@@ -166,7 +166,10 @@ if __name__ == "__main__":
         filename = f"prompts_{stamp}-{suffix}.csv"
     with open(filename, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=columns, extrasaction="ignore")
-        w.writeheader()
+        w.writerow({
+            column: f"prompt({Path(args.data).name})" if column == "prompt" else column
+            for column in columns
+        })
         for i, row in enumerate(rows, 1):
             w.writerow(row)
             if args.split and i % args.split == 0 and i < len(rows):

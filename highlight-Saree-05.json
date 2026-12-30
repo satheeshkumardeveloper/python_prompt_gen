@@ -1,0 +1,312 @@
+{
+  "character": "same adult woman, 17 years old, warm brown skin, oval face, thick dark eyebrows, almond eyes, long single braid over one shoulder, small gold jhumkas, gold choker, slender athletic build",
+  "negative": "extra fingers, fused fingers, deformed hands, warped limbs, extra limbs, asymmetric eyes, plastic skin, oversaturated, watermark, text, logo, blurry, low-res, jpeg artifacts, cropped head, distorted anatomy, cartoon, illustration, 3d render, nudity, sheer transparency, lingerie-only styling",
+  "params": "--ar 4:5 --s 250 | steps 30-40 | CFG 5-7 (SDXL) / 3.5 (Flux) | DPM++ 2M Karras",
+  "leads": [
+    "Traditional South Indian Saree Editorial",
+    "Dreamy Village Saree Fashion",
+    "Elegant Tamil Traditional Look",
+    "Rustic Indian Village Portrait",
+    "Golden Hour Saree Photography",
+    "Traditional Temple Jewelry Editorial",
+    "Romantic Rural Fashion Editorial",
+    "Classic Silk Saree Photography",
+    "Graceful Village Beauty Editorial",
+    "South Indian Bridal-Inspired Editorial"
+  ],
+  "blouses": [
+    "Traditional Short-Sleeve Silk Saree Blouse",
+    "Deep Round-Neck Silk Blouse",
+    "U-Neck Traditional Saree Blouse",
+    "Square-Neck Embroidered Blouse",
+    "Back-Tie Silk Saree Blouse",
+    "Gold-Border Traditional Blouse",
+    "Elbow-Sleeve Kanchipuram Blouse",
+    "Floral Embroidered Silk Blouse",
+    "Traditional Puffed-Sleeve Blouse",
+    "Sleeveless Silk Saree Blouse"
+  ],
+  "petticoats": [
+    "Traditional Matching Cotton Saree Petticoat",
+    "Silk Saree Inner Skirt",
+    "Gold-Border Saree Petticoat",
+    "Matching Contrast-Color Petticoat",
+    "Traditional Cotton Waist Petticoat",
+    "Soft Satin Saree Underskirt",
+    "Classic Long Saree Petticoat",
+    "Traditional Silk Inner Skirt",
+    "Pleated Saree Underskirt",
+    "Color-Coordinated Saree Petticoat"
+  ],
+  "locations": [
+    "Traditional Tamil Nadu Village",
+    "Rustic South Indian Village Courtyard",
+    "Traditional Mud-House Veranda",
+    "Village Temple Entrance",
+    "Green Paddy Field Pathway",
+    "Traditional Coconut Grove",
+    "Rural Village Pond",
+    "Old Chettinad House Courtyard",
+    "Traditional Village Street",
+    "Village House Wooden Doorway"
+  ],
+  "midriffs": [
+    "Naturally visible midriff between the saree blouse and waist drape",
+    "Traditional saree draping with visible navel",
+    "Low-waist saree drape revealing the natural waistline",
+    "Clearly visible stomach above the saree pleats",
+    "Elegant exposed midriff with traditional waist styling",
+    "Saree pallu arranged to frame the waist",
+    "Traditional navel-visible saree draping",
+    "Natural waistline visible beneath the blouse",
+    "Classic South Indian saree drape with exposed midriff",
+    "Graceful waist and belly visibility with traditional pleats"
+  ],
+  "poses": [
+    "Confident Hip-Pop Pose",
+    "Elegant Over-the-Shoulder Pose",
+    "Graceful Saree-Pallu Holding Pose",
+    "Playful Side-Glance Pose",
+    "Traditional Hip-Hand Pose",
+    "Gentle Hair-Toss Pose",
+    "Romantic Chin-Tilt Pose",
+    "Elegant Waist-Twist Pose",
+    "Graceful Back-Turn Pose",
+    "Soft Lip-Bite Expression Pose",
+    "Saree-Pallu Adjusting Pose",
+    "Confident Side-Profile Pose",
+    "Playful Looking-Back Pose",
+    "Gentle Head-Tilt Pose",
+    "Elegant Standing Pose with One Hand on Hip"
+  ],
+  "categories": {
+    "Traditional South Indian Saree Editorial": {
+      "setting": [
+        "traditional Tamil village courtyard",
+        "rustic mud-house veranda",
+        "traditional wooden-pillared house",
+        "green paddy field surroundings",
+        "village temple courtyard",
+        "old Chettinad mansion entrance",
+        "traditional village pathway",
+        "rural coconut tree garden",
+        "village pond surroundings",
+        "traditional tiled-roof farmhouse"
+      ],
+      "lighting": [
+        "soft morning sunlight",
+        "warm golden-hour lighting",
+        "diffused natural daylight",
+        "sunlight filtering through coconut trees",
+        "warm late-afternoon illumination",
+        "soft sunset backlighting",
+        "natural courtyard sunlight",
+        "gentle overcast daylight",
+        "cinematic warm sunlight",
+        "soft window-filtered lighting"
+      ],
+      "camera": [
+        "85mm f/1.8 portrait lens",
+        "50mm f/1.4 portrait lens",
+        "100mm portrait lens",
+        "80mm medium format",
+        "85mm f/2.8",
+        "70mm editorial portrait lens",
+        "35mm environmental portrait lens",
+        "50mm eye-level composition",
+        "85mm full-body framing",
+        "105mm beauty portrait lens"
+      ]
+    },
+    "Traditional Saree Jewelry Editorial": {
+      "setting": [
+        "traditional village jewelry styling",
+        "Chettinad wooden interior",
+        "temple-inspired courtyard",
+        "rustic traditional veranda",
+        "heritage mansion entrance",
+        "traditional bridal dressing room",
+        "village garden setting",
+        "ornamental wooden doorway",
+        "traditional stone-pillared hall",
+        "South Indian heritage home"
+      ],
+      "lighting": [
+        "warm gold-reflecting sunlight",
+        "soft natural face illumination",
+        "golden-hour jewelry highlights",
+        "diffused window lighting",
+        "warm traditional indoor lighting",
+        "soft cinematic highlights",
+        "bright natural daylight",
+        "gentle side lighting",
+        "warm amber illumination",
+        "subtle jewelry-reflection lighting"
+      ],
+      "camera": [
+        "85mm jewelry portrait lens",
+        "100mm macro detail lens",
+        "50mm f/1.4",
+        "105mm beauty lens",
+        "70mm close portrait lens",
+        "90mm jewelry detail framing",
+        "85mm shallow-depth portrait",
+        "60mm editorial lens",
+        "50mm eye-level framing",
+        "100mm close-up composition"
+      ]
+    },
+    "Traditional Temple Jewelry Styling": {
+      "setting": [
+        "traditional gold jhumka earrings",
+        "South Indian jimiki earrings",
+        "traditional thithi chuti forehead ornament",
+        "delicate gold hip chain",
+        "thin gold neck chain",
+        "traditional Lakshmi coin necklace",
+        "small gold nose stud",
+        "traditional glass bangles",
+        "gold waist belt styling",
+        "classic temple jewelry combination"
+      ],
+      "lighting": [
+        "soft golden jewelry highlights",
+        "warm natural sunlight",
+        "bright temple courtyard light",
+        "gentle face illumination",
+        "golden-hour backlighting",
+        "soft diffused daylight",
+        "warm indoor illumination",
+        "subtle gold reflections",
+        "cinematic jewelry lighting",
+        "natural balanced exposure"
+      ],
+      "camera": [
+        "100mm macro jewelry photography",
+        "85mm face and jewelry portrait",
+        "50mm traditional fashion portrait",
+        "105mm close-up lens",
+        "70mm medium portrait",
+        "90mm forehead jewelry detail",
+        "85mm shallow-depth portrait",
+        "60mm editorial photography",
+        "50mm eye-level composition",
+        "100mm necklace detail framing"
+      ]
+    },
+    "Tempting Traditional Saree Poses": {
+      "setting": [
+        "traditional village courtyard",
+        "rustic wooden veranda",
+        "village garden pathway",
+        "coconut grove surroundings",
+        "traditional house entrance",
+        "green paddy field background",
+        "village pond walkway",
+        "heritage mansion balcony",
+        "traditional temple corridor",
+        "flower-filled village garden"
+      ],
+      "lighting": [
+        "warm golden-hour sunlight",
+        "soft morning illumination",
+        "natural sunlight through trees",
+        "romantic sunset lighting",
+        "diffused outdoor daylight",
+        "soft cinematic backlighting",
+        "warm afternoon glow",
+        "gentle side illumination",
+        "natural face highlights",
+        "soft golden reflections"
+      ],
+      "camera": [
+        "85mm f/1.8",
+        "50mm f/1.4",
+        "70mm portrait lens",
+        "100mm beauty lens",
+        "35mm environmental lens",
+        "80mm medium format",
+        "85mm full-body framing",
+        "50mm three-quarter composition",
+        "105mm close-up portrait",
+        "70mm eye-level photography"
+      ]
+    },
+    "Rustic Village Saree Editorial": {
+      "setting": [
+        "traditional mud-house surroundings",
+        "old village wooden doorway",
+        "rural stone pathway",
+        "traditional tiled-roof house",
+        "green village farmland",
+        "rustic village courtyard",
+        "coconut tree plantation",
+        "traditional village well",
+        "quiet rural street",
+        "old South Indian farmhouse"
+      ],
+      "lighting": [
+        "soft morning sunlight",
+        "warm golden-hour lighting",
+        "diffused cloudy daylight",
+        "natural sunlight through trees",
+        "warm late-afternoon light",
+        "soft sunset backlighting",
+        "bright countryside daylight",
+        "gentle shade beneath trees",
+        "warm natural reflections",
+        "cinematic rural lighting"
+      ],
+      "camera": [
+        "85mm f/1.8",
+        "50mm f/1.4",
+        "100mm portrait lens",
+        "80mm medium format",
+        "85mm f/2.8",
+        "70mm editorial lens",
+        "35mm environmental photography",
+        "50mm full-body framing",
+        "105mm beauty portrait",
+        "60mm natural-light portrait"
+      ]
+    },
+    "Traditional Village Beauty Editorial": {
+      "setting": [
+        "flower-adorned village courtyard",
+        "traditional jasmine garden",
+        "rustic wooden veranda",
+        "green village garden",
+        "traditional house balcony",
+        "village temple garden",
+        "old stone courtyard",
+        "rural farmhouse entrance",
+        "coconut grove pathway",
+        "heritage home interior"
+      ],
+      "lighting": [
+        "soft natural face lighting",
+        "golden-hour glow",
+        "diffused morning light",
+        "warm sunset illumination",
+        "gentle tree-filtered sunlight",
+        "soft cinematic daylight",
+        "warm interior lighting",
+        "natural window illumination",
+        "subtle backlighting",
+        "balanced editorial exposure"
+      ],
+      "camera": [
+        "85mm beauty portrait",
+        "50mm f/1.4",
+        "100mm close-up portrait",
+        "70mm medium portrait",
+        "105mm facial detail lens",
+        "80mm medium format",
+        "60mm editorial photography",
+        "85mm shallow-depth lens",
+        "50mm eye-level portrait",
+        "90mm close-up framing"
+      ]
+    }
+  }
+}
