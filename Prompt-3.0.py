@@ -30,7 +30,6 @@ def load_data(name):
     CATEGORIES = data["categories"]
 
 
-load_data(DEFAULT_DATA)
 CORE_COLUMNS = ["id", "category", "location", "prompt"]
 ALL_COLUMNS = ["id", "category", "location", "character", "negative", "params", "prompt"]
 
@@ -97,7 +96,7 @@ if __name__ == "__main__":
             "\n"
             "Each prompt combines a lead, a top, a bottom, a midriff detail, a pose,\n"
             "and a setting, lighting and camera taken from one category, plus a location.\n"
-            f"Categories ({len(CATEGORIES)}) are used in rotation, so prompts are spread evenly across them."
+            "Categories are used in rotation, so prompts are spread evenly across them."
         ),
         epilog=(
             "examples:\n"

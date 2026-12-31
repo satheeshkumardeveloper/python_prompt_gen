@@ -16,7 +16,7 @@ From this directory, run:
 python3 Prompt-3.0.py
 ```
 
-By default, this creates 10 prompts in a timestamped CSV in the current directory. The CSV's prompt header identifies the source data file, for example `prompt(highlight.json)`. Select a different JSON file with `-d`:
+By default, this reads `highlight.json` and creates 10 prompts in a timestamped CSV in the current directory. The CSV's prompt header identifies the source data file, for example `prompt(highlight.json)`. Select a different JSON file with `-d`; the default file is not needed when another file is selected:
 
 ```bash
 python3 Prompt-3.0.py -p 100 -d highlight-02.json
@@ -44,6 +44,18 @@ python3 Prompt-3.0.py -o id,prompt,category
 ```
 
 Generated CSV files are ignored by Git. The generator stores previously used prompt text in `prompts.db`, next to the script, and avoids generating the same prompt again. Remove that database file if you intentionally want to reset the history.
+
+## Convert CSV to SQLite inserts
+
+Convert a UTF-8 CSV with a `prompt` or `prompt(filename)` header into a SQL file:
+
+```bash
+python3 csv_to_mysql.py prompts.csv
+```
+
+Enter a category when prompted; it is used for every row, even if the CSV has a category column. The inserts target `prompt_collection` and supply only `prompt` and `category`, so the database supplies `id` and `created_at`. Other CSV columns are ignored. Blank separator rows are skipped, and empty values remain empty strings.
+
+By default, the SQL file has the same name as the CSV with a `.sql` extension. Use `-o output.sql` to choose another path; existing files are not overwritten. The generated SQL uses SQLite syntax and UTF-8 and does not create the destination table. The script retains its original `csv_to_mysql.py` filename.
 
 ## Use the browser interface
 
